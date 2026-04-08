@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi primera web</title>
+    <style>
+
+        table, th, td {border: 1px solid black;
+
+
+        }
+    </style>
+
+
+</head>
+<body>
+    <h1>Mi pimer heading</h1> <!-- Para indicar tirulos dentro de la web-->
+    <h2>Mi pimer heading</h2> <!-- Subtitulos, sub subtitullo-->
+    <h3> Lo mismo</h3>
+    <h4> Quinto heading</h4>
+    <h5> Sexto heading</h5> <!-- h7 ya no existe-->
+
+    <p> Chanchito feliz esta feliz</p> <!-- Parrafos-->
+    <p> Esta triste ahora</p>
+
+    <hr> <!-- Esto es para crear una linea de separacion-->
+    <h2> Otro subtitulo</h2>
+    <p> Otra etiqueta</p>
+    <p> Etiqueta algo mas <span style="color:blue">importante </span> y que sea algo mas largo</p>
+    <!-- Se uso un poco de CSS para cambiarle el color a "importante"-->
+
+    <p> Etiqueta algo mas <span style="color:blue">importante </span> y que sea 
+        <br> algo mas largo</p>
+    <!-- Ese br sirve para hacer un "enter" y que se vea abajo-->
+
+    <!-- Hipervinculo-->
+     <a href="https://www.google.com/?hl=es">Ir a Google</a>
+    <br>
+     <!-- abrirlo en una nueva pesatana-->
+    <a target="_blank" href="https://www.google.com/?hl=es">Ir a Google en otra pagina</a>
+    <br>
+    <br>
+    <!-- Para imagen-->
+    
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6RBepS2X3qhEe-Z6cBZNSW0Kes_Rgq9W3mQ&s"  />
+
+    <br>
+    <br>
+
+    <!-- Imagen desde archivos-->
+
+    <img  src="jill.jpg" />
+    <br>
+
+    <!-- Imagen desde otra carpeta-->
+    
+    <img src="img/claire.jpg "/>
+
+
+    <br>
+    <br>
+
+    <!-- Para editar el amcho "width"-->
+    <!-- Para el alto "height"-->
+    <img src="img/leon.jpg" width="400" height="250" /> 
+
+
+    <!-- FORMULARIO -->
+    
+    <br>
+    <br>
+
+    <form>
+        <label for="NOMBRE">Nombre</label> 
+        <input value="Zaid" id="NOMBRE"/>      <!-- Para pincharlo-->
+    </form>
+
+    <br>
+
+
+    <!-- Name recibe el nombre que se escriba-->
+    <!-- Placeholder para que aparezca que tiene que escribir -->
+    <!-- Submit es para un boton-->
+    <!-- Para type hay "email, password, radio (boton), checkbox, file"-->
+    <form action="/formulario" method="POST">
+        <label for="Apellido">Apellido</label>
+        <input value="Huaquisto" id="Apellido" name="Apellido"  placeholder="Apellido"/>
+        <input type="submit" id="Apellido" name="Apellido"  placeholder="Apellido"/>
+        <input type="text" id="Apellido" name="Apellido"  placeholder="Apellido"/>
+        <input type="file" id="Apellido" name="Apellido"  placeholder="Apellido"/>
+    
+        <br>
+        <br>
+
+        <!-- Algo nuevo-->
+    
+        <label for="Apellido2"> Apellido2</label>
+        <input value="Zapana" id="Apellido2" placeholder="Segundo Apellido" name="Apellido2" />
+        
+        <br>
+        <!-- Caja de comentario-->
+        <!-- Roes es filas-->
+        <!-- cols es igual a columnas-->
+        <br>
+        <label for="comentario" > Comentario</label> 
+        <br>
+        <textarea rows="10" cols="50"  id="comentario"  name="comentario" placeholder="Agrega un comentario"> Escibe un comenario </textarea>
+        <br>
+        <!-- Ultima etiqueta, para enviar, eso se hace con actio, arriba-->
+        <!-- Value es para dar nombre ya escrito-->
+        <!-- buttpon, reset, submit-->
+        <button type="submit"> <img src="img/leon.jpg"  />   Enviar</button>
+    </form>
+
+
+
+
+    <!-- Ultimas etiquetas, ul = lista no ordenada, con punto en negro-->
+    <!-- lI = lIST  ITERM-->
+    <ul>
+
+        <li> Elmento 1</Li>
+        <li> Elmento 2</Li>
+        <li> Elmento 3</Li>
+
+    </ul>
+    <!-- ol = Ahora con lista ordenada-->
+    <ol>
+        <li value="2"> Elemento ordenado 1</li>
+        <li> Elemento ordenado 2</li>
+        <li> Elemento ordenado 3</li>
+    </ol>
+
+    <!-- Otra que es anidar-->
+    <!-- Ctrl + espacio es para que aparezcan las opciones-->
+    <ol>
+        <li value="2"> Elemento ordenado 1</li>
+        <li> Elemento ordenado 2</li>
+        <li> Elemento ordenado 3</li>
+        <li>
+            <ol>
+                <li style="list-style:lower-alpha ;">Sub elemento  </li>
+                <li style="list-style:lower-alpha ;">Sub elemento  </li>
+                <li style="list-style-type: lower-alpha;">Sub elemento </li>
+                <li style="list-style-type:lower-alpha;"> Sub elemento</li>
+            </ol>
+        </li>
+    </ol>
+
+    <!-- Ahora vamos a las tablas-->
+    <!-- tr = table row (fila de tabla)-->
+    <!-- th (columna) es una cabecera-->
+    <!-- td tambien es para columna-->
+    <!-- Etiqueta td es para poder definir elementos estandares-->
+    <table style="width: 500PX;">
+
+    
+        <tr>
+            <th> precio</th>
+            <th> prooducto</th>
+        </tr>
+        <tr>
+
+
+            <td> Hola beats</td>
+            <td> Es gratis</td>
+        </tr>
+        <tr>
+            <td> No es gratis</td>
+            <td> Ppitas</td>
+
+        </tr>
+    </table>
+
+    <br>
+    <!-- Mas etiquetas para la tabla-->
+    <!-- thead y tbody-->
+    <table style="width: 500px;">
+        
+            <thead> 
+                <tr>
+                    <th> precio</th>
+                    <th> prooducto</th>
+                </tr>
+            </thead>
+
+            <tbody> 
+                <tr>
+
+
+                    <td> Hola beats</td>
+                    <td> Es gratis</td>
+                </tr>
+                <tr>
+                    <td> No es gratis</td>
+                    <td> Ppitas</td>
+
+                </tr>
+            </tbody>
+
+            <tfoot>
+
+                <td>total</td>
+                <td>20.9</td>
+            </tfoot>
+
+
+    </table>
+
+
+</body>
+</html>
